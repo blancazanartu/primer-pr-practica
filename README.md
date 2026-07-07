@@ -1,6 +1,6 @@
 # Primer PR Práctica
 
-Este repositorio es para practicar mi primer Pull Reqeust en GitHub.
+Este repositorio es para practicar mi primer Pull Request en GitHub.
 
 ## Contenido
 
